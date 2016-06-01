@@ -2,7 +2,6 @@
 * [RDFLib](https://github.com/RDFLib)
 * [OntoSPy](https://github.com/lambdamusic/OntoSPy)
 * [-ontop-](https://github.com/ontop)
-* [SWIT](http://sele.inf.um.es/swit/) (Note: source code NA)
 * [nanopub-java](https://github.com/Nanopublication/nanopub-java)
 * [Redland RDF](http://librdf.org/)
 * [GFF](http://gmod.org/wiki/GFF3) tools:
@@ -18,6 +17,8 @@
   [Oracle's VCF loader](https://docs.oracle.com/cd/E27594_02/doc.101/e27509/resultdata.htm#CIAEBGAH), [sparql-vcf](https://github.com/JervenBolleman/sparql-vcf)
 * [Marker2Sequence](https://github.com/PBR/Marker2Sequence)
 * [Protege](https://github.com/protegeproject/protege) & [tutorial](https://github.com/geneontology/protege-tutorial)
+* [SWIT](http://sele.inf.um.es/swit/) (Note: source code NA)
+* [COEUS](https://github.com/bioinformatics-ua/COEUS)
 * [GA4GH Genomics API](https://github.com/ga4gh)
 
 **Controlled vocabularies & ontologies**
