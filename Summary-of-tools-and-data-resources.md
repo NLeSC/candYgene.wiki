@@ -23,9 +23,10 @@
 **Controlled vocabularies & ontologies**
 * [Feature Annotation Location Description Ontology (FALDO)](https://github.com/JervenBolleman/FALDO)
 * [Genomic Feature and Variation Ontology (GFVO)](https://github.com/BioInterchange/Ontologies)
-* [Sequece Ontology (SO)](http://www.sequenceontology.org/)
+* [Sequence Ontology (SO)](http://www.sequenceontology.org/)
 * [Gene Ontology (GO)](http://geneontology.org/)
 * [Protein Ontology (PRO)](http://pir.georgetown.edu/pro/)
+* [Orthology Ontology](https://github.com/qfo/OrthologyOntology)
 * [DDBJ/ENA/GenBank Feature Table Definition](http://www.insdc.org/documents/feature-table)
 * [Biointerchange](https://www.codamono.com/biointerchange/)
 * [EDAM](https://github.com/edamontology/edamontology)
