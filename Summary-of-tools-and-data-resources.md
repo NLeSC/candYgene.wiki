@@ -23,6 +23,7 @@
 * [SWIT](http://sele.inf.um.es/swit/) (Note: source code NA)
 * [COEUS](https://github.com/bioinformatics-ua/COEUS)
 * [Silk](http://silkframework.org/)
+* [SMS Platform](http://sms.risis.eu/)
 * [Bio2RDF](https://github.com/bio2rdf)
 * [GA4GH Genomics API](https://github.com/ga4gh)
 
