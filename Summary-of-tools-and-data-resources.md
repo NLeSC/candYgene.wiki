@@ -31,6 +31,7 @@
 * [Gene Ontology (GO)](http://geneontology.org/)
 * [Protein Ontology (PRO)](http://pir.georgetown.edu/pro/)
 * [Orthology Ontology](https://github.com/qfo/OrthologyOntology)
+* [Evidence & Conclusion Ontology](http://evidenceontology.org/Welcome.html)
 * [DDBJ/ENA/GenBank Feature Table Definition](http://www.insdc.org/documents/feature-table)
 * [Crop Ontology](http://www.cropontology.org/)
 * [Plant Ontology](http://plantontology.org/)
