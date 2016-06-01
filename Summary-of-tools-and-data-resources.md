@@ -3,6 +3,7 @@
 * [OntoSPy](https://github.com/lambdamusic/OntoSPy)
 * [-ontop-](https://github.com/ontop)
 * [nanopub-java](https://github.com/Nanopublication/nanopub-java)
+* [Research Objects](http://www.researchobject.org/)
 * [Redland RDF](http://librdf.org/)
 * [GFF](http://gmod.org/wiki/GFF3) tools:
   [gffutils](https://github.com/daler/gffutils),
