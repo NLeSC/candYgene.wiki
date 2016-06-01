@@ -20,6 +20,7 @@
 * [Protege](https://github.com/protegeproject/protege) & [tutorial](https://github.com/geneontology/protege-tutorial)
 * [SWIT](http://sele.inf.um.es/swit/) (Note: source code NA)
 * [COEUS](https://github.com/bioinformatics-ua/COEUS)
+* [Silk](http://silkframework.org/)
 * [Bio2RDF](https://github.com/bio2rdf)
 * [GA4GH Genomics API](https://github.com/ga4gh)
 
