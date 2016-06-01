@@ -2,6 +2,7 @@
 * [RDFLib](https://github.com/RDFLib)
 * [OntoSPy](https://github.com/lambdamusic/OntoSPy)
 * [-ontop-](https://github.com/ontop)
+* [SWIT](http://sele.inf.um.es/swit/) (Note: source code NA)
 * [nanopub-java](https://github.com/Nanopublication/nanopub-java)
 * [Redland RDF](http://librdf.org/)
 * [GFF](http://gmod.org/wiki/GFF3) tools:
