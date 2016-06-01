@@ -1,12 +1,16 @@
 **Tools & libs**
 * [RDFLib](https://github.com/RDFLib)
 * [OntoSPy](https://github.com/lambdamusic/OntoSPy)
-* [-ontop-](https://github.com/ontop)
+* [RDB2RDF](http://www.rdb2rdf.org/) tools:
+  [-ontop-](https://github.com/ontop),
+  [morph-RDB](https://github.com/oeg-upm/morph-rdb),
+  [r2rml-parser](https://github.com/nkons/r2rml-parser),
+  [pyrdb2rdf](https://github.com/nisavid/pyrdb2rdf),
+  [rdb2rdf-harness](https://github.com/aftiqb/rdb2rdf-harness)
 * [nanopub-java](https://github.com/Nanopublication/nanopub-java)
 * [Research Objects](http://www.researchobject.org/)
 * [Redland RDF](http://librdf.org/)
 * [SWObjects](https://github.com/ericprud/SWObjects)
-* [morph-RDB](https://github.com/oeg-upm/morph-rdb)
 * [GFF](http://gmod.org/wiki/GFF3) tools:
   [gffutils](https://github.com/daler/gffutils),
   [validator](https://github.com/modENCODE-DCC/validator),
