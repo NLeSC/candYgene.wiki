@@ -45,4 +45,5 @@
 * [UniProtKB](http://www.uniprot.org/downloads)
 * [Ensembl Plants](http://plants.ensembl.org/)
 * [Plant Reactome](http://plantreactome.gramene.org/)
+* [1001 Arabidopsis Genomes](http://1001genomes.org/)
 
