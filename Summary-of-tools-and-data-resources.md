@@ -25,6 +25,7 @@
   [vcftools](https://vcftools.github.io/),
   [Oracle's VCF loader](https://docs.oracle.com/cd/E27594_02/doc.101/e27509/resultdata.htm#CIAEBGAH), [sparql-vcf](https://github.com/JervenBolleman/sparql-vcf)
 * [Marker2Sequence](https://github.com/PBR/Marker2Sequence)
+* [JBrowse](https://github.com/GMOD/jbrowse)
 * [Protege](https://github.com/protegeproject/protege) & [tutorial](https://github.com/geneontology/protege-tutorial)
 * [SWIT](http://sele.inf.um.es/swit/) (Note: source code NA)
 * [COEUS](https://github.com/bioinformatics-ua/COEUS)
