@@ -12,6 +12,7 @@
 * [Research Objects](http://www.researchobject.org/)
 * [Redland RDF](http://librdf.org/)
 * [SWObjects](https://github.com/ericprud/SWObjects)
+* [OpenRefine](http://openrefine.org/)
 * [GFF](http://gmod.org/wiki/GFF3) tools:
   [gffutils](https://github.com/daler/gffutils),
   [validator](https://github.com/modENCODE-DCC/validator),
