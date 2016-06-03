@@ -14,6 +14,7 @@
 * [Redland RDF](http://librdf.org/)
 * [SWObjects](https://github.com/ericprud/SWObjects)
 * [OpenRefine](http://openrefine.org/)
+* [Tabix](http://www.htslib.org/doc/tabix.html)
 * [GFF](http://gmod.org/wiki/GFF3) tools:
   [gffutils](https://github.com/daler/gffutils),
   [validator](https://github.com/modENCODE-DCC/validator),
@@ -25,7 +26,9 @@
   [vcf-kit](https://github.com/AndersenLab/vcf-kit),
   [vcftoolbox](https://github.com/moonso/vcftoolbox),
   [vcftools](https://vcftools.github.io/),
-  [Oracle's VCF loader](https://docs.oracle.com/cd/E27594_02/doc.101/e27509/resultdata.htm#CIAEBGAH), [sparql-vcf](https://github.com/JervenBolleman/sparql-vcf)
+  [HTSlib](https://github.com/samtools/htslib)
+  [Oracle's VCF loader](https://docs.oracle.com/cd/E27594_02/doc.101/e27509/resultdata.htm#CIAEBGAH),
+  [sparql-vcf](https://github.com/JervenBolleman/sparql-vcf)
 * [Marker2Sequence](https://github.com/PBR/Marker2Sequence)
 * [JBrowse](https://github.com/GMOD/jbrowse) & [manual](http://gmod.org/wiki/JBrowse)
 * [Protege](https://github.com/protegeproject/protege) & [tutorial](https://github.com/geneontology/protege-tutorial)
