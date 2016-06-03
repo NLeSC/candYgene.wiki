@@ -21,7 +21,7 @@
   [BioRagel](https://github.com/lomereiter/bioragel)
 * [VCF](http://samtools.github.io/hts-specs/VCFv4.3.pdf) tools:
   [vcfnp](https://github.com/alimanfoo/vcfnp)+[benchmark](https://gist.github.com/alimanfoo/67fdcf58e364763fd0b6),
-  [HTSlib](https://github.com/samtools/htslib)([tabix](http://www.htslib.org/doc/tabix.html)),
+  [HTSlib](https://github.com/samtools/htslib) ([tabix](http://www.htslib.org/doc/tabix.html)),
   [PyVCF](https://github.com/jamescasbon/PyVCF),
   [vcf-kit](https://github.com/AndersenLab/vcf-kit),
   [vcftoolbox](https://github.com/moonso/vcftoolbox),
