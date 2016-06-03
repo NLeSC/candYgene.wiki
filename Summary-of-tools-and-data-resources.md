@@ -1,4 +1,5 @@
 **Tools & libs**
+* [Virtuoso OSE](https://github.com/openlink/virtuoso-opensource)
 * [RDFLib](https://github.com/RDFLib)
 * [OntoSPy](https://github.com/lambdamusic/OntoSPy)
 * [RDB2RDF](http://www.rdb2rdf.org/) tools:
