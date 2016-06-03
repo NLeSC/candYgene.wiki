@@ -25,7 +25,7 @@
   [vcf-kit](https://github.com/AndersenLab/vcf-kit),
   [vcftoolbox](https://github.com/moonso/vcftoolbox),
   [vcftools](https://vcftools.github.io/),
-  [HTSlib](https://github.com/samtools/htslib)
+  [HTSlib](https://github.com/samtools/htslib),
   [Oracle's VCF loader](https://docs.oracle.com/cd/E27594_02/doc.101/e27509/resultdata.htm#CIAEBGAH),
   [sparql-vcf](https://github.com/JervenBolleman/sparql-vcf)
 * [Marker2Sequence](https://github.com/PBR/Marker2Sequence)
