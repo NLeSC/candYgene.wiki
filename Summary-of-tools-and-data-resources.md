@@ -47,6 +47,7 @@
 * [Orthology Ontology](https://github.com/qfo/OrthologyOntology)
 * [Evidence & Conclusion Ontology](http://evidenceontology.org/Welcome.html)
 * [DDBJ/ENA/GenBank Feature Table Definition](http://www.insdc.org/documents/feature-table)
+* [INSDC Ontology](https://github.com/tfuji/INSDC)
 * [Crop Ontology](http://www.cropontology.org/)
 * [Plant Ontology](http://plantontology.org/)
 * [Biointerchange](https://www.codamono.com/biointerchange/)
