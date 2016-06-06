@@ -59,7 +59,7 @@
 * [OBO Foundry](http://www.obofoundry.org/)
 * [BioPortal](https://bioportal.bioontology.org/)
 
-**Molecular databases**
+**Molecular databases & Web Services**
 * [EBI's collection](http://ftp.ebi.ac.uk/pub/databases/)
 * [NCBI's collection](http://ftp.ncbi.nlm.nih.gov/)
 * [GenomeNet](http://www.genome.jp/)
@@ -73,4 +73,5 @@
 * [Tomato Fruit Mutations](http://kdcomm.net/~tomato/Tomato/mutant.html)
 * [TFGD](http://ted.bti.cornell.edu/)
 * [Animal QTLdb](http://www.animalgenome.org/)
+* [EBI Search (EB-eye)](http://www.ebi.ac.uk/ebisearch)
 
