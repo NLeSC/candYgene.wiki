@@ -31,6 +31,7 @@
   [sparql-vcf](https://github.com/JervenBolleman/sparql-vcf)
 * [Marker2Sequence](https://github.com/PBR/Marker2Sequence)
 * [JBrowse](https://github.com/GMOD/jbrowse) & [manual](http://gmod.org/wiki/JBrowse)
+* [BioJS](https://biojsnet.herokuapp.com/)
 * [Protege](https://github.com/protegeproject/protege) & [tutorial](https://github.com/geneontology/protege-tutorial)
 * [LODEStar](https://github.com/EBISPOT/lodestar)
 * [SWIT](http://sele.inf.um.es/swit/) (Note: source code NA)
