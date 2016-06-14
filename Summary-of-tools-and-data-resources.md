@@ -61,6 +61,7 @@
 * [EDAM](https://github.com/edamontology/edamontology)
 * [CSVW Namespace Vocabulary Terms](https://www.w3.org/ns/csvw)
 * [Ontology Lookup Service (OLS)](http://www.ebi.ac.uk/ols/)
+* [Ontobee](http://www.ontobee.org/)
 * [OBO Foundry](http://www.obofoundry.org/)
 * [BioPortal](https://bioportal.bioontology.org/)
 
