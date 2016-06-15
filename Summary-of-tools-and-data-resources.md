@@ -80,4 +80,5 @@
 * [TFGD](http://ted.bti.cornell.edu/)
 * [Animal QTLdb](http://www.animalgenome.org/)
 * [EBI Search (EB-eye)](http://www.ebi.ac.uk/ebisearch)
+* [Identifiers.org](http://identifiers.org/)
 
