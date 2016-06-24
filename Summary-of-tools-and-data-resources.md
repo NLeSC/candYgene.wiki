@@ -48,11 +48,13 @@
 **Controlled vocabularies & ontologies**
 * [Feature Annotation Location Description Ontology (FALDO)](https://github.com/JervenBolleman/FALDO)
 * [Genomic Feature and Variation Ontology (GFVO)](https://github.com/BioInterchange/Ontologies)
+* [Reference Sequence Annotation (RSA)](http://purl.bioontology.org/ontology/RSA)
 * [Sequence Ontology (SO)](http://www.sequenceontology.org/)
 * [Gene Ontology (GO)](http://geneontology.org/)
 * [Protein Ontology (PRO)](http://pir.georgetown.edu/pro/)
 * [Orthology Ontology](https://github.com/qfo/OrthologyOntology)
 * [Evidence & Conclusion Ontology](http://evidenceontology.org/Welcome.html)
+* [Nanopub](http://www.nanopub.org/nschema#Nanopublication)
 * [DDBJ/ENA/GenBank Feature Table Definition](http://www.insdc.org/documents/feature-table)
 * [INSDC Ontology](https://github.com/tfuji/INSDC)
 * [Crop Ontology](http://www.cropontology.org/)
