@@ -46,6 +46,7 @@
 * [DBCLS](https://github.com/dbcls)
 
 **Controlled vocabularies & ontologies**
+* [Basic Formal Ontology (BFO)](https://github.com/BFO-ontology)
 * [Feature Annotation Location Description Ontology (FALDO)](https://github.com/JervenBolleman/FALDO)
 * [Genomic Feature and Variation Ontology (GFVO)](https://github.com/BioInterchange/Ontologies)
 * [Reference Sequence Annotation (RSA)](http://purl.bioontology.org/ontology/RSA)
