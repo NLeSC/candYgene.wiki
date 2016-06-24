@@ -1,26 +1,16 @@
-Solanum lycopersicum (tomato)
+# Solanum lycopersicum (tomato)
 
-ENA accession: GCA_000188115.2
+ENA assembly accession: [GCA_000188115.2](http://www.ebi.ac.uk/ena/data/view/GCA_000188115.2)
 
 Name: SL2.50
 
 Title: Solyc2.50
 
-Link: http://www.ebi.ac.uk/ena/data/view/GCA_000188115.2q
-
 Chromosomes: CM001064.2 - CM001075.2
 
-Link: http://www.ebi.ac.uk/ena/data/view/CM001064.2
+DDBJ/EMBL/GenBank accession: [AEKE00000000.2](http://www.ncbi.nlm.nih.gov/nuccore/AEKE00000000.2)
 
-DDBJ/EMBL/GenBank accession: AEKE00000000.2
-
-Link: http://www.ncbi.nlm.nih.gov/nuccore/AEKE00000000.2
-
-EnsemblPlants
-
-http://plants.ensembl.org/Solanum_lycopersicum/Info/Annotation
-
-Assembly: SL2.50, INSDC Assembly GCA_000188115.2 Oct 2014
+[EnsemblPlants](http://plants.ensembl.org/Solanum_lycopersicum/Info/Annotation) Assembly: SL2.50, INSDC Assembly GCA_000188115.2 Oct 2014
 
 Database version: 84.250
 
