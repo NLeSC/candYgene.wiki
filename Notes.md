@@ -77,6 +77,7 @@ SL2.50ch11	http://www.ebi.ac.uk/ena/data/view/CM001074.2
 SL2.50ch12	http://www.ebi.ac.uk/ena/data/view/CM001075.2
 
 [The Tomato Genome Consortium, 2012](http://www.nature.com/nature/journal/v485/n7400/full/nature11119.html)
+([Suppl.](http://www.nature.com/nature/journal/v485/n7400/extref/nature11119-s1.pdf))
 
 Primary accessions from Sequence Read Archive ([SRA](http://www.ncbi.nlm.nih.gov/sra/)) not found:
 
