@@ -75,3 +75,12 @@ SL2.50ch10	http://www.ebi.ac.uk/ena/data/view/CM001073.2 !!! 65527505
 SL2.50ch11	http://www.ebi.ac.uk/ena/data/view/CM001074.2
 
 SL2.50ch12	http://www.ebi.ac.uk/ena/data/view/CM001075.2
+
+[The Tomato Genome Consortium, 2012](http://www.nature.com/nature/journal/v485/n7400/full/nature11119.html)
+
+Primary accessions from Sequence Read Archive ([SRA](http://www.ncbi.nlm.nih.gov/sra/)) not found:
+
+RNA-Seq transcriptome data: [SRA049915](http://www.ncbi.nlm.nih.gov/nuccore/?term=SRA049915), [SRA050797](http://www.ncbi.nlm.nih.gov/nuccore/?term=SRA050797), [SRA048144](http://www.ncbi.nlm.nih.gov/nuccore/?term=SRA048144)
+
+[BOGAS](http://bioinformatics.psb.ugent.be/webtools/bogas/) system used to allow the community to access the tomato genome data for expert curation of the automatic gene prediction and function  description.
+set up to host the Tomato genome. 
