@@ -52,6 +52,8 @@ SGN tomato choromosomes
 
 `##sequence-region SL2.50ch12 1 67145203`
 
+SL2.50ch00	None
+
 SL2.50ch01	http://www.ebi.ac.uk/ena/data/view/CM001064.2
 
 SL2.50ch02	http://www.ebi.ac.uk/ena/data/view/CM001065.2
@@ -75,6 +77,8 @@ SL2.50ch10	http://www.ebi.ac.uk/ena/data/view/CM001073.2 !!! 65527505
 SL2.50ch11	http://www.ebi.ac.uk/ena/data/view/CM001074.2
 
 SL2.50ch12	http://www.ebi.ac.uk/ena/data/view/CM001075.2
+
+INSDC (GenBank): [12 tomato chromosomes](http://www.ncbi.nlm.nih.gov/nuccore?term=CM001064:CM001075[PACC])
 
 [The Tomato Genome Consortium, 2012](http://www.nature.com/nature/journal/v485/n7400/full/nature11119.html)
 ([Suppl.](http://www.nature.com/nature/journal/v485/n7400/extref/nature11119-s1.pdf))
