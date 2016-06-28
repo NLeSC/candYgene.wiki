@@ -54,6 +54,7 @@
 * [Sequence Ontology (SO)](http://www.sequenceontology.org/)
 * [Gene Ontology (GO)](http://geneontology.org/)
 * [Protein Ontology (PRO)](http://pir.georgetown.edu/pro/)
+* [UniProt Core Ontology](http://www.uniprot.org/core)
 * [Orthology Ontology](https://github.com/qfo/OrthologyOntology)
 * [Evidence & Conclusion Ontology (ECO)](http://evidenceontology.org/Welcome.html)
 * [Nanopub](http://www.nanopub.org/nschema#Nanopublication)
