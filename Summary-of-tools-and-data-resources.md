@@ -63,6 +63,7 @@
 * [INSDC Ontology](https://github.com/tfuji/INSDC)
 * [Crop Ontology](http://www.cropontology.org/)
 * [Plant Ontology](http://plantontology.org/)
+* [Semanticscience Integrated Ontology (SIO)](https://code.google.com/archive/p/semanticscience/wikis/SIO.wiki)
 * [Biointerchange](https://www.codamono.com/biointerchange/)
 * [EDAM](https://github.com/edamontology/edamontology)
 * [CSVW Namespace Vocabulary Terms](https://www.w3.org/ns/csvw)
