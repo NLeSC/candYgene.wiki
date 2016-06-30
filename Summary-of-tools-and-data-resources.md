@@ -88,6 +88,7 @@
 * [Tomato Fruit Mutations](http://kdcomm.net/~tomato/Tomato/mutant.html)
 * [TFGD](http://ted.bti.cornell.edu/)
 * [Animal QTLdb](http://www.animalgenome.org/)
+* [Open PHACTS](https://www.openphacts.org/)
 * [EBI Search (EB-eye)](http://www.ebi.ac.uk/ebisearch)
 * [Identifiers.org](http://identifiers.org/)
 
