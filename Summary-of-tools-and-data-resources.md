@@ -45,6 +45,7 @@
 * [AKSW](https://github.com/AKSW)
 * [GA4GH Genomics API](https://github.com/ga4gh)
 * [DBCLS](https://github.com/dbcls)
+* [Data2Semantics](http://data2semantics.github.io/)
 
 **Controlled vocabularies & ontologies**
 * [Basic Formal Ontology (BFO)](https://github.com/BFO-ontology)
