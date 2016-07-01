@@ -69,6 +69,7 @@
 * [CSVW Namespace Vocabulary Terms](https://www.w3.org/ns/csvw)
 * [Vocabulary of Interlinked Datasets (VoID)](https://www.w3.org/TR/void/)
 * [Data Catalog Vocabulary (DCAT)](https://www.w3.org/TR/vocab-dcat/)
+* [Simple Knowledge Organization System (SKOS)](https://www.w3.org/2004/02/skos/)
 * [Ontology Lookup Service (OLS)](http://www.ebi.ac.uk/ols/)
 * [Ontobee](http://www.ontobee.org/)
 * [OBO Foundry](http://www.obofoundry.org/)
