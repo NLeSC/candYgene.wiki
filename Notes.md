@@ -78,6 +78,8 @@ SL2.50ch11	http://www.ebi.ac.uk/ena/data/view/CM001074.2
 
 SL2.50ch12	http://www.ebi.ac.uk/ena/data/view/CM001075.2
 
+Missing `##genome-build` pragma from SGN tomato genome annotation GFF files.
+
 INSDC (GenBank): [12 tomato chromosomes](http://www.ncbi.nlm.nih.gov/nuccore?term=CM001064:CM001075[PACC])
 
 [The Tomato Genome Consortium, 2012](http://www.nature.com/nature/journal/v485/n7400/full/nature11119.html)
