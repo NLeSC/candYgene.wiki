@@ -90,4 +90,9 @@ Primary accessions from Sequence Read Archive ([SRA](http://www.ncbi.nlm.nih.gov
 RNA-Seq transcriptome data: [SRA049915](http://www.ncbi.nlm.nih.gov/nuccore/?term=SRA049915), [SRA050797](http://www.ncbi.nlm.nih.gov/nuccore/?term=SRA050797), [SRA048144](http://www.ncbi.nlm.nih.gov/nuccore/?term=SRA048144)
 
 [BOGAS](http://bioinformatics.psb.ugent.be/webtools/bogas/) system used to allow the community to access the tomato genome data for expert curation of the automatic gene prediction and function  description.
-set up to host the Tomato genome. 
+set up to host the Tomato genome.
+
+GFF file with ITAG2.4 genome annotations
+* attributes field contains references to a.o. UniProt IDs rather than ACC
+* mRNA:Solyc01g079620.2.1..."Note=...**-- D2EBC3_9SOLN" -> refers to MYB12 gene
+* genome locations e.g., for [MYB12](http://www.ncbi.nlm.nih.gov/gene/100191123) gene, differ between SGN and NCBI's Gene!
