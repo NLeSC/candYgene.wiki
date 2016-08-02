@@ -91,7 +91,7 @@ RNA-Seq transcriptome data: [SRA049915](http://www.ncbi.nlm.nih.gov/nuccore/?ter
 
 [BOGAS](http://bioinformatics.psb.ugent.be/webtools/bogas/) system was set up to host the tomato genome. It allows the community to access the tomato genome data for expert curation of the automatic gene prediction and function description.
 
-No idea what _from_BOGAS=1_ in the _attribute_field of the GFF file means.
+No idea what _from_BOGAS=1_ in the _attribute_ field of the GFF file means.
 
 GFF file with ITAG2.4 genome annotations
 * attributes field contains references to a.o. UniProt IDs rather than ACC
