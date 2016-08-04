@@ -78,6 +78,7 @@
 * [AberOWL](http://aber-owl.net/)
 
 **Molecular databases & Web Services**
+* [EBI's RDF platform](https://www.ebi.ac.uk/rdf/)
 * [EBI's collection](http://ftp.ebi.ac.uk/pub/databases/)
 * [NCBI's collection](http://ftp.ncbi.nlm.nih.gov/)
 * [GenomeNet](http://www.genome.jp/)
