@@ -84,7 +84,9 @@
 * [Sol Genomics Network (SGN)](https://solgenomics.net/)
 * [Gramene](http://gramene.org/)
 * [UniProtKB](http://www.uniprot.org/downloads)
-* [Ensembl Plants](http://plants.ensembl.org/), [GFF3 files](ftp://ftp.ensemblgenomes.org/pub/plants/release-32/gff3/)
+* [Ensembl Plants](http://plants.ensembl.org/):
+  [GFF3](ftp://ftp.ensemblgenomes.org/pub/plants/release-32/gff3/),
+  [RDF](ftp://ftp.ensemblgenomes.org/pub/plants/release-32/rdf/)
 * [Plant Reactome](http://plantreactome.gramene.org/)
 * [PlantCyc](http://www.plantcyc.org/)
 * [Planteome](http://planteome.org/)
