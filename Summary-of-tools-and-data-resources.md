@@ -88,6 +88,7 @@
 * [Ensembl Plants](http://plants.ensembl.org/):
   [GFF3](ftp://ftp.ensemblgenomes.org/pub/plants/release-32/gff3/),
   [RDF](ftp://ftp.ensemblgenomes.org/pub/plants/release-32/rdf/)
+* [AgroLD](http://volvestre.cirad.fr:8080/agrold/)
 * [Plant Reactome](http://plantreactome.gramene.org/)
 * [PlantCyc](http://www.plantcyc.org/)
 * [Planteome](http://planteome.org/)
