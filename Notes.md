@@ -101,3 +101,13 @@ GFF file with ITAG2.4 genome annotations
 **Sequence Ontology**
 
 SO properties do not resolve (same way as SO classes): [#367](https://github.com/The-Sequence-Ontology/SO-Ontologies/issues/367)
+
+**SGN/UniProt/EnsemblPlants**
+
+There seems to be a discrepancy in the number of tomato protein-coding genes among databases (UniProt, EnsemblPlants and SGN). In fact, UniProt claims to import the tomato data from Ensembl; however, the numbers differ despite using the same data source.
+
+SGN (ITAG2.40, genome assembly SL2.50): 34725
+
+UniProt Reference Proteome: 33952
+
+EnsemblPlants: 33837
