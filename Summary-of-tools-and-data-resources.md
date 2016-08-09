@@ -22,6 +22,7 @@
   [gffutils](https://github.com/daler/gffutils),
   [validator](https://github.com/modENCODE-DCC/validator),
   [gff2RDF](https://github.com/PBR/gff2RDF),
+  [HTSeq](https://github.com/simon-anders/htseq)
   [BioRagel](https://github.com/lomereiter/bioragel)
 * [VCF](http://samtools.github.io/hts-specs/VCFv4.3.pdf) tools:
   [vcfnp](https://github.com/alimanfoo/vcfnp)+[benchmark](https://gist.github.com/alimanfoo/67fdcf58e364763fd0b6),
