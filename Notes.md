@@ -97,3 +97,7 @@ GFF file with ITAG2.4 genome annotations
 * attributes field contains references to a.o. UniProt IDs rather than ACC
 * mRNA:Solyc01g079620.2.1..."Note=...**-- D2EBC3_9SOLN" -> refers to MYB12 gene
 * genome locations e.g., for [MYB12](http://www.ncbi.nlm.nih.gov/gene/100191123) gene, differ between SGN and NCBI's Gene!
+
+**Sequence Ontology**
+
+SO properties do not resolve (same way as SO classes): [#367](https://github.com/The-Sequence-Ontology/SO-Ontologies/issues/367)
