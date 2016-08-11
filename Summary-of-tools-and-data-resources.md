@@ -62,6 +62,7 @@
 * [Evidence & Conclusion Ontology (ECO)](http://evidenceontology.org/Welcome.html)
 * [Nanopub](http://www.nanopub.org/nschema#Nanopublication)
 * [Provenance Authoring and Versioning ontology (PAV)](https://code.google.com/archive/p/pav-ontology/)
+* [Bibliographic Ontology (BIBO)](http://www.bibliontology.com/)
 * [DDBJ/ENA/GenBank Feature Table Definition](http://www.insdc.org/documents/feature-table)
 * [INSDC Ontology](https://github.com/tfuji/INSDC)
 * [Crop Ontology](http://www.cropontology.org/)
