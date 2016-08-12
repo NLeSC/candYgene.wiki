@@ -23,7 +23,8 @@
   [validator](https://github.com/modENCODE-DCC/validator),
   [gff2RDF](https://github.com/PBR/gff2RDF),
   [BioRagel](https://github.com/lomereiter/bioragel),
-  [HTSeq](https://github.com/simon-anders/htseq)
+  [HTSeq](https://github.com/simon-anders/htseq),
+  [gffread](https://github.com/gpertea/gffread)
 * [VCF](http://samtools.github.io/hts-specs/VCFv4.3.pdf) tools:
   [vcfnp](https://github.com/alimanfoo/vcfnp)+[benchmark](https://gist.github.com/alimanfoo/67fdcf58e364763fd0b6),
   [HTSlib](https://github.com/samtools/htslib) ([tabix](http://www.htslib.org/doc/tabix.html)),
