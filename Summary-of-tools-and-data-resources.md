@@ -12,7 +12,8 @@
   [rdb2rdf-harness](https://github.com/aftiqb/rdb2rdf-harness),
   [RMLio](https://github.com/RMLio),
   [triplify](https://github.com/pebbie/triplify),
-  [sqltriples](https://pypi.python.org/pypi/sqltriples)
+  [sqltriples](https://pypi.python.org/pypi/sqltriples),
+  [Web-Karma](https://github.com/usc-isi-i2/Web-Karma)
 * [nanopub-java](https://github.com/Nanopublication/nanopub-java)
 * [Research Objects](http://www.researchobject.org/)
 * [Redland RDF](http://librdf.org/)
