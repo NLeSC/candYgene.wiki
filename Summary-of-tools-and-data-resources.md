@@ -50,6 +50,7 @@
 * [Data2Semantics](http://data2semantics.github.io/)
 
 **Controlled vocabularies & ontologies**
+* [OWL 2 Web Ontology Language](https://www.w3.org/TR/owl2-overview/#)
 * [Basic Formal Ontology (BFO)](https://github.com/BFO-ontology)
 * [Feature Annotation Location Description Ontology (FALDO)](https://github.com/JervenBolleman/FALDO)
 * [Genomic Feature and Variation Ontology (GFVO)](https://github.com/BioInterchange/Ontologies)
