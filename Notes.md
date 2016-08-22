@@ -115,4 +115,4 @@ EnsemblPlants: 33837
 
 # Solanum tuberosum (potato)
 
-In the latest potato genome annotation file (PGSC_DM_V403_genes.gff) there are many duplicate (non-unique) IDs. For example, ID=PGSC0003DMC400044550 refers to CDS feature type but is referenced 57 times in the attribute field of this file! These "duplicate" features seem to differ in start/end genomic positions, which means there are alternative CDS per gene due to alternative start/stop codons. Please note that feature IDs MUST be unique within GFF file.
+In the latest potato genome annotation file ([PGSC_DM_V403_genes.gff](http://solanaceae.plantbiology.msu.edu/data/PGSC_DM_V403_representative_genes.gff.zip)) there are many duplicate (non-unique) IDs. For example, ID=PGSC0003DMC400044550 refers to CDS feature type but is referenced 57 times in the attribute field of this file! These "duplicate" features seem to differ in start/end genomic positions, which means there are alternative CDS per gene due to alternative start/stop codons. Please note that feature IDs MUST be unique within GFF file.
