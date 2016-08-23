@@ -1,5 +1,5 @@
 **Tools & libs**
-* [Virtuoso OSE](https://github.com/openlink/virtuoso-opensource)
+* [Virtuoso OSE](https://github.com/openlink/virtuoso-opensource) ([doc](http://docs.openlinksw.com/))
 * [RDFLib](https://github.com/RDFLib)
 * [RDForms](https://github.com/MetaSolutionsAB/rdforms)
 * [SuRF](https://github.com/cosminbasca/surfrdf)
