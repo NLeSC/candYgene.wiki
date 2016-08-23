@@ -101,7 +101,7 @@ GFF file with ITAG2.4 genome annotations
 
 **Sequence Ontology**
 
-SO properties do not resolve (same way as SO classes): [#367](https://github.com/The-Sequence-Ontology/SO-Ontologies/issues/367)
+SO properties do not resolve (same way as SO classes): [#367](https://github.com/The-Sequence-Ontology/SO-Ontologies/issues/367). Moreover, SO properties do not have restricted/constrained domain and range. For example, `genome_of` should have the domain and range restricted to SO:0001026 (genome) and NCBITaxon classes, respectively.
 
 **SGN/UniProt/EnsemblPlants**
 
