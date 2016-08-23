@@ -123,3 +123,5 @@ ST4.03ch01	BestORF	CDS	83380124	83380462	.	+	0	ID=PGSC0003DMC400044550;Parent=PG
 Another issue with the GFF file is that it does not conform to GFF3 (as claimed using the `###gff-version 3` pragma in the header). Specifically, it's using a dialect with a few attributes in (non-standard) lower case (e.g. `name` and `note`, which, by convention, should start with upper case). Moreover, the values of the `name` attributes are enclosed by double quotes (which is GFF2).
 
 `ST4.03ch06	BGI	gene	40015235	40016538	.	.	.	ID=PGSC0003DMG400016317;name="LEAUX=ARABIDOPSIS auxin-regulated protein homolog"`
+
+equal sign '=' not allowed as values?
