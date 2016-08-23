@@ -115,4 +115,11 @@ EnsemblPlants: 33837
 
 # Solanum tuberosum (potato)
 
-There are many duplicate (non-unique) feature IDs found in the potato genome annotation files (PGSC [v4.03](http://solanaceae.plantbiology.msu.edu/data/PGSC_DM_V403_representative_genes.gff.zip) or [v3.4](https://solgenomics.net/metadata/file/15/download)). For example, ID=PGSC0003DMC400044550 refers to CDS feature type but is referenced 57 times in the attribute field of this file! These "duplicate" features seem to differ in start/end genomic positions, which means there are alternative CDS per gene due to alternative start/stop codons. Please note that feature IDs MUST be unique within GFF file.
+There are many duplicate (non-unique) feature IDs found in the potato genome annotation files (PGSC [v4.03](http://solanaceae.plantbiology.msu.edu/data/PGSC_DM_V403_representative_genes.gff.zip) or [v3.4](https://solgenomics.net/metadata/file/15/download)). For example, `ID=PGSC0003DMC400044550` refers to CDS feature type but is referenced 57 times in the attribute field of this file! These "duplicate" features seem to differ in start/end genomic positions, which means there are alternative CDS per gene due to alternative start/stop codons. Please note that feature IDs MUST be unique within GFF file.
+
+`ST4.03ch01	BestORF	CDS	83378891	83379001	.	+	0	ID=PGSC0003DMC400044550;Parent=PGSC0003DMT400066098;name="PTOR"
+ST4.03ch01	BestORF	CDS	83380124	83380462	.	+	0	ID=PGSC0003DMC400044550;Parent=PGSC0003DMT400066098;name="PTOR"`
+
+Another issue with the GFF file is that it does not conform to GFF3 (as claimed using the `###gff-version 3` pragma in the header). Specifically, it's using a dialect with a few attributes in (non-standard) lower case (e.g. `name` and `note`, which, by convention, should start with upper case). Moreover, the values of the `name` attributes are enclosed by double quotes (which is GFF2).
+
+`ST4.03ch06	BGI	gene	40015235	40016538	.	.	.	ID=PGSC0003DMG400016317;name="LEAUX=ARABIDOPSIS auxin-regulated protein homolog"`
