@@ -90,6 +90,7 @@
 * [GenomeNet](http://www.genome.jp/)
 * [Sol Genomics Network (SGN)](https://solgenomics.net/)
 * [Gramene](http://gramene.org/)
+* [SoyKB](http://soykb.org/)
 * [UniProtKB](http://www.uniprot.org/downloads)
 * [Ensembl Plants](http://plants.ensembl.org/):
   [GFF3](ftp://ftp.ensemblgenomes.org/pub/plants/release-32/gff3/),
