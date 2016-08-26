@@ -15,6 +15,7 @@
   [sqltriples](https://pypi.python.org/pypi/sqltriples),
   [Web-Karma](https://github.com/usc-isi-i2/Web-Karma) (KR2RML)
 * [nanopub-java](https://github.com/Nanopublication/nanopub-java)
+* [ShEx](http://shexspec.github.io/semantics/)
 * [Research Objects](http://www.researchobject.org/)
 * [Redland RDF](http://librdf.org/)
 * [SWObjects](https://github.com/ericprud/SWObjects)
