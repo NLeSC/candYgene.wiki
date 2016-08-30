@@ -124,4 +124,12 @@ Another issue with the GFF file is that it does not conform to GFF3 (as claimed 
 
 `ST4.03ch06	BGI	gene	40015235	40016538	        .	.	.	ID=PGSC0003DMG400016317;name="LEAUX=ARABIDOPSIS auxin-regulated protein homolog"`
 
-The equals sign '=' is a reserved character and should be escaped/encoded (see `LEUX=ARABIDOPSIS` in the attribute field).  
+The equals sign '=' is a reserved character and should be escaped/encoded (see `LEUX=ARABIDOPSIS` in the attribute field).
+
+# Solanum pennellii (wild tomato)
+
+Example marker data in [GFF](ftp://ftp.solgenomics.net/genomes/Solanum_pennellii/sgnMarkersSpenn.gff3):
+
+`Spenn-ch12      sgn_markers     match   2621812 2622049 .       +       .       Alias=SGN-M1347;ID=T0028;Note=marker name(s): T0028 SGN-M1347 |identity=99.58|escore=2e-126`
+
+This line triggers a _gffutils_ `AssertionError`. The equals sign '=' is a reserved character and should be escaped/encoded (see `identity=...` in the attribute field).
