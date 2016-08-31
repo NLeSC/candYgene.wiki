@@ -52,7 +52,7 @@ SGN tomato choromosomes
 
 `##sequence-region SL2.50ch12 1 67145203`
 
-SL2.50ch00	None
+SL2.50ch00	None (unmapped scaffolds or pseudomolecule)
 
 SL2.50ch01	http://www.ebi.ac.uk/ena/data/view/CM001064.2
 
