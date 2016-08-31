@@ -91,7 +91,7 @@ Primary accessions from Sequence Read Archive ([SRA](http://www.ncbi.nlm.nih.gov
 
 RNA-Seq transcriptome data: [SRA049915](http://www.ncbi.nlm.nih.gov/nuccore/?term=SRA049915), [SRA050797](http://www.ncbi.nlm.nih.gov/nuccore/?term=SRA050797), [SRA048144](http://www.ncbi.nlm.nih.gov/nuccore/?term=SRA048144)
 
-[BOGAS/ORCAE](http://bioinformatics.psb.ugent.be/webtools/bogas/) system was set up to host the tomato genome and allow the community-based curation of the automatic gene predictions and function descriptions. No idea what _from_BOGAS=1_ in the _attribute_ field of the GFF file means.
+[BOGAS/ORCAE](http://bioinformatics.psb.ugent.be/webtools/bogas/) system was set up to host the tomato genome and allow the community-based curation of the automatic gene predictions and function descriptions. The _from_BOGAS=1_ in the GFF _attribute_ field means that the genes came from the original annotation (previous to SL2.5 assembly) whereas _from_BOGAS=0_ means that the annotation has been added by manual curation.
 
 GFF file with ITAG2.4 genome annotations
 * attributes field contains references to a.o. UniProt IDs rather than ACC
