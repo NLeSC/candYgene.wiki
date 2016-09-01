@@ -132,4 +132,4 @@ Example marker data in [GFF](ftp://ftp.solgenomics.net/genomes/Solanum_pennellii
 
 `Spenn-ch12      sgn_markers     match   2621812 2622049 .       +       .       Alias=SGN-M1347;ID=T0028;Note=marker name(s): T0028 SGN-M1347 |identity=99.58|escore=2e-126`
 
-This line triggers a _gffutils_ `AssertionError`. The equals sign '=' is a reserved character and should be escaped/encoded (see `identity=...` in the attribute field).
+This line triggers a _gffutils_ `AssertionError`(see issue [#82](https://github.com/daler/gffutils/issues/82)). The equals sign '=' is a reserved character and should be escaped/encoded (see `identity=...` in the attribute field).
