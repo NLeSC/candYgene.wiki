@@ -2,6 +2,7 @@
 * [Virtuoso OSE](https://github.com/openlink/virtuoso-opensource) ([doc](http://docs.openlinksw.com/))
 * [RDFLib](https://github.com/RDFLib)
 * [RDForms](https://github.com/MetaSolutionsAB/rdforms)
+* [RDFUnit](http://aksw.org/Projects/RDFUnit.html)
 * [SuRF](https://github.com/cosminbasca/surfrdf)
 * [OntoSPy](https://github.com/lambdamusic/OntoSPy)
 * [RDB2RDF](http://www.rdb2rdf.org/) tools:
