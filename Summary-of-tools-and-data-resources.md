@@ -17,7 +17,10 @@
   [sqltriples](https://pypi.python.org/pypi/sqltriples),
   [Web-Karma](https://github.com/usc-isi-i2/Web-Karma) (KR2RML)
 * [nanopub-java](https://github.com/Nanopublication/nanopub-java)
-* [ShEx](http://shexspec.github.io/semantics/)
+* Shape expression languages:
+  [ShEx](http://shexspec.github.io/semantics/),
+  [SPIN](https://www.w3.org/Submission/spin-overview/),
+  [SHACL](https://www.w3.org/TR/shacl/)
 * [Research Objects](http://www.researchobject.org/)
 * [Redland RDF](http://librdf.org/)
 * [SWObjects](https://github.com/ericprud/SWObjects)
