@@ -3,8 +3,11 @@
 * [RDFLib](https://github.com/RDFLib)
 * [RDForms](https://github.com/MetaSolutionsAB/rdforms)
 * [RDFUnit](http://aksw.org/Projects/RDFUnit.html)
+* [rdf-uml-diagram](https://github.com/plt-tud/rdf-uml-diagram)
 * [SuRF](https://github.com/cosminbasca/surfrdf)
 * [OntoSPy](https://github.com/lambdamusic/OntoSPy)
+* RDF revision management tools:
+  [r43ples](https://github.com/plt-tud/r43ples),
 * [RDB2RDF](http://www.rdb2rdf.org/) tools:
   [-ontop-](https://github.com/ontop),
   [morph-RDB](https://github.com/oeg-upm/morph-rdb),
