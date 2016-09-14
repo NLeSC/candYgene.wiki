@@ -8,6 +8,8 @@
 * [OntoSPy](https://github.com/lambdamusic/OntoSPy)
 * RDF revision management tools:
   [r43ples](https://github.com/plt-tud/r43ples),
+  [QuitDiff](https://github.com/AKSW/QuitDiff),
+  [QuitStore](https://github.com/AKSW/QuitStore)
 * [RDB2RDF](http://www.rdb2rdf.org/) tools:
   [-ontop-](https://github.com/ontop),
   [morph-RDB](https://github.com/oeg-upm/morph-rdb),
