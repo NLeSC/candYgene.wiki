@@ -50,6 +50,7 @@
 * [JBrowse](https://github.com/GMOD/jbrowse) & [manual](http://gmod.org/wiki/JBrowse)
 * [BioJS](https://biojsnet.herokuapp.com/)
 * [Protege](https://github.com/protegeproject/protege) & [tutorial](https://github.com/geneontology/protege-tutorial)
+* [LODmilla](https://github.com/dsd-sztaki-hu/LODmilla-frontend)
 * [LODEStar](https://github.com/EBISPOT/lodestar)
 * [SWIT](http://sele.inf.um.es/swit/) (Note: source code NA)
 * [COEUS](https://github.com/bioinformatics-ua/COEUS)
