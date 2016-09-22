@@ -20,7 +20,8 @@
   [triplify](https://github.com/pebbie/triplify),
   [Sparqlify](https://github.com/AKSW/Sparqlify),
   [sqltriples](https://pypi.python.org/pypi/sqltriples),
-  [Web-Karma](https://github.com/usc-isi-i2/Web-Karma) (KR2RML)
+  [Web-Karma](https://github.com/usc-isi-i2/Web-Karma) (KR2RML),
+  [Map-On](http://arc.salleurl.edu/mapon/) (username: _guest@user.com_; passwd: _guestuser_)
 * [nanopub-java](https://github.com/Nanopublication/nanopub-java)
 * Shape expression languages:
   [ShEx](http://shexspec.github.io/semantics/),
