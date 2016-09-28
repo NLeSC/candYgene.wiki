@@ -62,6 +62,7 @@
 * [GA4GH Genomics API](https://github.com/ga4gh)
 * [DBCLS](https://github.com/dbcls)
 * [Data2Semantics](http://data2semantics.github.io/)
+* [Otter](http://www.sanger.ac.uk/science/tools/otter)
 
 **Controlled vocabularies & ontologies**
 * [OWL 2 Web Ontology Language](https://www.w3.org/TR/owl2-overview/#)
