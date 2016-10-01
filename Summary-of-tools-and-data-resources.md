@@ -98,6 +98,7 @@
 * [OBO Foundry](http://www.obofoundry.org/)
 * [BioPortal](https://bioportal.bioontology.org/)
 * [AberOWL](http://aber-owl.net/)
+* [VarioML](https://github.com/VarioML/VarioML)
 
 **Molecular databases & Web Services**
 * [EBI's RDF platform](https://www.ebi.ac.uk/rdf/)
