@@ -27,6 +27,7 @@
   [ShEx](http://shexspec.github.io/semantics/),
   [SPIN](https://www.w3.org/Submission/spin-overview/),
   [SHACL](https://www.w3.org/TR/shacl/)
+* [grlc](http://grlc.io/)
 * [Research Objects](http://www.researchobject.org/)
 * [Redland RDF](http://librdf.org/)
 * [SWObjects](https://github.com/ericprud/SWObjects)
