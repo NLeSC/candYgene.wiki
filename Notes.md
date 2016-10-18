@@ -142,3 +142,5 @@ Duplicates found with feature ID 'P1' in `sgnMarkersSpenn.gff3` file:
 ...
 Spenn-ch08	sgn_markers	match	60369685	60369838	.	+	.	Alias=SGN-M1313-2;ID=P1;Note=marker name(s): P1 SGN-M1313-2 |identity=85.06|escore=6e-26
 </code></pre>
+
+Note: Use the -u option for SIGA.py.
