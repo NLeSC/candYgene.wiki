@@ -135,3 +135,10 @@ Example marker data in [GFF](ftp://ftp.solgenomics.net/genomes/Solanum_pennellii
 This line triggers a _gffutils_ `AssertionError`(see issue [#82](https://github.com/daler/gffutils/issues/82)). The equals sign '=' is a reserved character and should be escaped/encoded (see `identity=...` in the attribute field).
 
 Consider using transform function(s) to pre-proceess attributes fields (issue [#65](https://github.com/daler/gffutils/issues/65)).
+
+Duplicates found with feature ID 'P1' in `sgnMarkersSpenn.gff3` file:
+
+<pre><code>Spenn-ch08	sgn_markers	match	60369685	60369838	.	+	.	Alias=SGN-M1313;ID=P1;Note=marker name(s): P1 SGN-M1313 |identity=85.06|escore=4e-26
+...
+Spenn-ch08	sgn_markers	match	60369685	60369838	.	+	.	Alias=SGN-M1313-2;ID=P1;Note=marker name(s): P1 SGN-M1313-2 |identity=85.06|escore=6e-26
+</code></pre>
