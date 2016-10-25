@@ -78,6 +78,7 @@
 * [UniProt Core Ontology](http://www.uniprot.org/core)
 * [Orthology Ontology](https://github.com/qfo/OrthologyOntology)
 * [Evidence & Conclusion Ontology (ECO)](http://evidenceontology.org/Welcome.html)
+* [STATistics Ontology (STATO)](http://stato-ontology.org/)
 * [Phenotype and Trait Ontology (PATO)](https://github.com/pato-ontology/pato)
 * [Nanopub](http://www.nanopub.org/nschema#Nanopublication)
 * [Provenance Authoring and Versioning ontology (PAV)](https://code.google.com/archive/p/pav-ontology/)
