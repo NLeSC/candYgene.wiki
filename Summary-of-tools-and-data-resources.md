@@ -66,6 +66,7 @@
 * [Otter](http://www.sanger.ac.uk/science/tools/otter)
 
 **Controlled vocabularies & ontologies**
+* [Dublin Core](http://www.dublincore.org)
 * [OWL 2 Web Ontology Language](https://www.w3.org/TR/owl2-overview/#)
 * [Basic Formal Ontology (BFO)](https://github.com/BFO-ontology)
 * [Feature Annotation Location Description Ontology (FALDO)](https://github.com/JervenBolleman/FALDO)
