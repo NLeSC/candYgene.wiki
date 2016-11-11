@@ -120,6 +120,7 @@
   [RDF](ftp://ftp.ensemblgenomes.org/pub/plants/release-32/rdf/)
 * [AgroLD](http://volvestre.cirad.fr:8080/agrold/)
 * [Plant Reactome](http://plantreactome.gramene.org/)
+* [Gen2Phen](http://www.gen2phen.org/)
 * [PlantCyc](http://www.plantcyc.org/)
 * [Planteome](http://planteome.org/)
 * [1001 Arabidopsis Genomes](http://1001genomes.org/)
