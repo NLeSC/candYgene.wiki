@@ -29,6 +29,7 @@
   [SHACL](https://www.w3.org/TR/shacl/)
 * [grlc](http://grlc.io/)
 * [Research Objects](http://www.researchobject.org/)
+* [ISA-tools](http://isa-tools.org/)
 * [Redland RDF](http://librdf.org/)
 * [SWObjects](https://github.com/ericprud/SWObjects)
 * [OpenRefine](http://openrefine.org/)
