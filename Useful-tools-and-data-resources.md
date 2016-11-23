@@ -110,6 +110,7 @@
 * [AberOWL](http://aber-owl.net/)
 * [VarioML](https://github.com/VarioML/VarioML)
 * [CEDAR](https://metadatacenter.org/)
+* [Linked Open Vocabularies (LOV)](http://lov.okfn.org/dataset/lov)
 
 **Molecular databases & Web Services**
 * [EBI's RDF platform](https://www.ebi.ac.uk/rdf/)
