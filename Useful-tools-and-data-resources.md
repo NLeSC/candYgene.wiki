@@ -66,6 +66,7 @@
 * [DBCLS](https://github.com/dbcls)
 * [Data2Semantics](http://data2semantics.github.io/)
 * [Otter](http://www.sanger.ac.uk/science/tools/otter)
+* [goatools](https://github.com/tanghaibao/goatools)
 
 **Controlled vocabularies & ontologies**
 * [Dublin Core](http://www.dublincore.org)
