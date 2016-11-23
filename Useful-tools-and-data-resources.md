@@ -109,6 +109,7 @@
 * [BioPortal](https://bioportal.bioontology.org/)
 * [AberOWL](http://aber-owl.net/)
 * [VarioML](https://github.com/VarioML/VarioML)
+* [CEDAR](https://metadatacenter.org/)
 
 **Molecular databases & Web Services**
 * [EBI's RDF platform](https://www.ebi.ac.uk/rdf/)
