@@ -23,6 +23,7 @@
   [Web-Karma](https://github.com/usc-isi-i2/Web-Karma) (KR2RML),
   [Map-On](http://arc.salleurl.edu/mapon/) (username: _guest@user.com_; passwd: _guestuser_)
 * [nanopub-java](https://github.com/Nanopublication/nanopub-java)
+* [nanobrowser](https://github.com/tkuhn/nanobrowser)
 * Shape expression languages:
   [ShEx](http://shexspec.github.io/semantics/),
   [SPIN](https://www.w3.org/Submission/spin-overview/),
