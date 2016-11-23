@@ -72,6 +72,7 @@
 * [Dublin Core](http://www.dublincore.org)
 * [OWL 2 Web Ontology Language](https://www.w3.org/TR/owl2-overview/#)
 * [Basic Formal Ontology (BFO)](https://github.com/BFO-ontology)
+* [BioTop](http://www2.imbi.uni-freiburg.de/ontology/biotop/)
 * [Feature Annotation Location Description Ontology (FALDO)](https://github.com/JervenBolleman/FALDO)
 * [Genomic Feature and Variation Ontology (GFVO)](https://github.com/BioInterchange/Ontologies)
 * [Biointerchange](https://www.codamono.com/biointerchange/)
