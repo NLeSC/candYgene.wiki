@@ -67,6 +67,7 @@
 * [Data2Semantics](http://data2semantics.github.io/)
 * [Otter](http://www.sanger.ac.uk/science/tools/otter)
 * [goatools](https://github.com/tanghaibao/goatools)
+* [VoID Editor](https://github.com/openphacts/Void-Editor2)
 
 **Controlled vocabularies & ontologies**
 * [Dublin Core](http://www.dublincore.org)
@@ -88,6 +89,7 @@
 * [Nanopub](http://www.nanopub.org/nschema#Nanopublication)
 * [Provenance Authoring and Versioning ontology (PAV)](https://code.google.com/archive/p/pav-ontology/)
 * [W3C HCLS Dataset Descriptions](https://github.com/W3C-HCLSIG/HCLSDatasetDescriptions)
+* [bioCADDIE WG3- DATS](https://github.com/biocaddie)
 * [Open PHACTS Dataset Descriptions](http://www.openphacts.org/specs/2013/WD-datadesc-20130912/#dataset-model)
 * [Bibliographic Ontology (BIBO)](http://www.bibliontology.com/)
 * [DDBJ/ENA/GenBank Feature Table Definition](http://www.insdc.org/documents/feature-table)
