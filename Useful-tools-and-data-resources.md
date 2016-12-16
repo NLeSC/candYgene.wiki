@@ -1,3 +1,5 @@
+## _Engineering is the art of making what you want from things you can get._
+
 **Tools & libs**
 * [Virtuoso OSE](https://github.com/openlink/virtuoso-opensource) ([doc](http://docs.openlinksw.com/))
 * [RDFLib](https://github.com/RDFLib)
