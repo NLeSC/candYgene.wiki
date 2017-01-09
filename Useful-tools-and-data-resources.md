@@ -73,6 +73,7 @@
 * [Otter](http://www.sanger.ac.uk/science/tools/otter)
 * [goatools](https://github.com/tanghaibao/goatools)
 * [VoID Editor](https://github.com/openphacts/Void-Editor2)
+* [Pachyderm](http://www.pachyderm.io/)
 
 **Controlled vocabularies & ontologies**
 * [Dublin Core](http://www.dublincore.org)
