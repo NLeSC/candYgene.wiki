@@ -31,6 +31,7 @@
   [SPIN](https://www.w3.org/Submission/spin-overview/),
   [SHACL](https://www.w3.org/TR/shacl/)
 * [grlc](http://grlc.io/)
+* [RDAtoolkit](http://www.rdatoolkit.org/)
 * [Research Objects](http://www.researchobject.org/)
 * [ISA-tools](http://isa-tools.org/)
 * [Redland RDF](http://librdf.org/)
