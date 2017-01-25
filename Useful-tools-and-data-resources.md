@@ -35,6 +35,7 @@
 * [Research Objects](http://www.researchobject.org/)
 * [ISA-tools](http://isa-tools.org/)
 * [Redland RDF](http://librdf.org/)
+* [RDFpro](http://rdfpro.fbk.eu/)
 * [SWObjects](https://github.com/ericprud/SWObjects)
 * [OpenRefine](http://openrefine.org/)
 * [csv2xml](http://andrewjwelch.com/code/xslt/csv/csv-to-xml_v2.html)
