@@ -8,6 +8,11 @@
 * [rdf-uml-diagram](https://github.com/plt-tud/rdf-uml-diagram)
 * [SuRF](https://github.com/cosminbasca/surfrdf)
 * [OntoSPy](https://github.com/lambdamusic/OntoSPy)
+* [SPARQL-generate](http://ci.emse.fr/sparql-generate/)
+* [Tarql](http://tarql.github.io/)
+* [csv2RDFlod](https://github.com/timrdf/csv2rdf4lod-automation)
+* [sETLr](https://github.com/tetherless-world/setlr)
+* [Protege-Cellfie-plugin](https://github.com/protegeproject/cellfie-plugin)
 * RDF revision management tools:
   [r43ples](https://github.com/plt-tud/r43ples),
   [QuitDiff](https://github.com/AKSW/QuitDiff),
