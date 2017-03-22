@@ -5,6 +5,7 @@
 * [RDFLib](https://github.com/RDFLib)
 * [RDForms](https://github.com/MetaSolutionsAB/rdforms)
 * [RDFUnit](http://aksw.org/Projects/RDFUnit.html)
+* [RDF validation turorial](https://weso.github.io/RDFValidation_ESWC16/)
 * [rdf-uml-diagram](https://github.com/plt-tud/rdf-uml-diagram)
 * [SuRF](https://github.com/cosminbasca/surfrdf)
 * [OntoSPy](https://github.com/lambdamusic/OntoSPy)
