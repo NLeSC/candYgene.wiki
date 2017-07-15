@@ -153,5 +153,5 @@
 * [Identifiers.org](http://identifiers.org/)
 
 **Other
-* [Ontology-based Data Access](http://obda-benchmark.org/)
-
+* [Ontology-based Data Access benchmarks](http://obda-benchmark.org/)
+* [Linked Data Benchmark Council](http://ldbcouncil.org/)
