@@ -152,6 +152,6 @@
 * [EBI Search (EB-eye)](http://www.ebi.ac.uk/ebisearch)
 * [Identifiers.org](http://identifiers.org/)
 
-**Other
+**Other**
 * [Ontology-based Data Access benchmarks](http://obda-benchmark.org/)
 * [Linked Data Benchmark Council](http://ldbcouncil.org/)
