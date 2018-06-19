@@ -124,7 +124,7 @@ Another issue with the GFF file is that it does not conform to GFF3 (as claimed 
 
 `ST4.03ch06	BGI	gene	40015235	40016538	        .	.	.	ID=PGSC0003DMG400016317;name="LEAUX=ARABIDOPSIS auxin-regulated protein homolog"`
 
-The equals sign '=' is a reserved character and should be escaped/encoded (see `LEUX=ARABIDOPSIS` in the attribute field).
+The equals sign '=' is a reserved character and should be escaped, encoded or removed (see `LEUX=ARABIDOPSIS` in the attribute field).
 
 # Solanum pennellii (wild tomato)
 
